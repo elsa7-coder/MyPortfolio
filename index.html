@@ -8,6 +8,7 @@
   <meta name="author" content="Elsabeth Berhanu">
   <title>Elsabeth Berhanu | Portfolio</title>
   <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" type="style/css" href="css/style.css">
 </head>
 <body>
  
@@ -15,15 +16,20 @@
 
 
 <header>
-    <canvas id="logo" width="120" height="120">Elsabeth Berhanu logo</canvas>
+    <canvas id="logo" >Elsabeth Berhanu logo</canvas>
     <h1>Elsabeth Berhanu</h1>
-    <img src="images/profile.jpg" alt="Portrait of Elsabeth Berhanu smiling" title="Elsabeth Berhanu" width="200" height="200">
+    <img id="myImage"
+       src="images/profile.jpg" 
+       alt=" My Image"
+        title="Elsabeth Berhanu" >
+
+
     <p>Software Engineering student and aspiring web developer.</p>
 
     <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
     <dialog id="hireDialog">
       <h2>Available for internships</h2>
-      <p>I am available for internships and freelance web projects from June 2027.</p>
+      <p>I am available for freelance web projects and internships from October 2027.</p>
       <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
       <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
@@ -31,8 +37,7 @@
     <nav>
       <a href="#about">About</a> |
       <a href="#skills">Skills</a> |
-     <!-- <a href="#projects">Projects</a> -->
-      <a href="#education">Education</a> |
+       <a href="#education">Education</a> |
       <a href="#contact">Contact</a> |
       <a href="projects.html">All Projects</a>
     </nav>
