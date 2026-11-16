@@ -1,5 +1,18 @@
+
+
+body{
+   background-color: antiquewhite; 
+}
 #logo{
-    width : "500"; 
+    width : "120"; 
     height : "120";}
 
+    #myImage {
+        width:"200";
+         height:"200";
+    }
+
+     #marking {
+        background-color: rgb(105, 233, 229);
+    }
     
