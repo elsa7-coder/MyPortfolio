@@ -1,8 +1,5 @@
 
-
-body{
-   background-color: antiquewhite; 
-}
+ 
 #logo{
     width : "120"; 
     height : "120";}
@@ -10,9 +7,28 @@ body{
     #myImage {
         width:"200";
          height:"200";
+     border-radius: 20%;
     }
 
      #marking {
         background-color: rgb(105, 233, 229);
     }
     
+
+    body {
+   background-color: rgb(214, 214, 207); 
+color: #66a2ab;  
+}
+h1 {
+color: #b337c3; /* hex */
+}
+h2 {
+color: rgb(184, 13, 193); /* the same blue in RGB */
+}
+h3 {
+
+color: hsl(212, 69%, 39%); /* the same blue in HSL */
+}
+mark {
+background-color: rgba(188, 148, 83, 0.35); /* see-through orange */
+}
