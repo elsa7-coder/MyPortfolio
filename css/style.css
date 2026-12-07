@@ -20,15 +20,21 @@
 color: #66a2ab;  
 }
 h1 {
-color: #b337c3; /* hex */
+color: #b337c3;  
 }
 h2 {
-color: rgb(184, 13, 193); /* the same blue in RGB */
+color: rgb(184, 13, 193);  
 }
 h3 {
 
-color: hsl(212, 69%, 39%); /* the same blue in HSL */
+color: hsl(212, 69%, 39%);  
 }
 mark {
-background-color: rgba(188, 148, 83, 0.35); /* see-through orange */
+background-color: rgba(188, 148, 83, 0.35);  
 }
+
+html {
+font-size: 16px;  }
+h1 { font-size: 2.5rem; }  
+h2 { font-size: 1.8rem; }  
+h3 { font-size: 1.2rem; }  
