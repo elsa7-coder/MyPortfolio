@@ -52,8 +52,13 @@ line-height: 1.2;
 font-weight: 600;
 }
    a {
-color: #1f5fa8;
+color: #1fa894;
 text-decoration: none;}
+
+a:link { color: #df092db1; }  
+a:visited { color: #6a3fa0; }  
+a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active { color: #b03a2e; }
 
 
 blockquote {
@@ -88,7 +93,7 @@ background-color: rgb(209, 158, 201);
 }
 
 #contact {
-background-color: #f9d9f6;
+background-color: #b9c3aa;
 }
 
 
@@ -146,8 +151,23 @@ content: "⬇ ";
 
 h2::before {
 content: "//";
-color: hsl(64, 70%, 71%);  
+color: hsl(245, 64%, 40%);  
 }
 h2 + p::first-line {
 font-weight: 600;
+}
+
+
+.btn:hover {
+background-color: #174a84; /* darker blue */
+}
+.btn-secondary:hover {
+background-color: #445566;
+}
+
+ol li:first-child {
+font-weight: 600;
+}
+ tbody tr:nth-child(even) {
+background-color: #eef2f7;
 }
