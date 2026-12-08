@@ -215,3 +215,15 @@ text-align: center;
 padding: 1.5rem 1rem;
 margin-top: 3rem;
 }
+
+section,
+aside {
+margin: 2rem 0;
+padding: 1.5rem;
+}
+aside {
+border-left: 6px solid hsl(37, 91%, 55%);
+}
+.card {
+padding: 1rem 1.5rem;
+margin: 1rem 0;}
