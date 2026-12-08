@@ -8,6 +8,8 @@
         width:"200";
          height:"200";
      border-radius: 20%;
+     text-align: right;
+
     }
 
      #marking {
@@ -170,4 +172,26 @@ font-weight: 600;
 }
  tbody tr:nth-child(even) {
 background-color: #eef2f7;
+}
+
+* {
+box-sizing: border-box;  
+}
+body {
+margin: 0;    
+}
+
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+header {
+text-align: center;
+padding: 2rem 1rem;
+}
+footer {
+text-align: center;
+padding: 1.5rem 1rem;
+margin-top: 3rem;
 }
