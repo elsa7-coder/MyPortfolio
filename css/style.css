@@ -128,3 +128,26 @@ text-decoration: underline dotted;
 text-transform: uppercase;
 letter-spacing: 1px;
 }
+
+
+
+a[href^="https"]::after {
+content: " ↗"; 
+}
+a[href^="mailto"]::before {
+content: "✉ ";
+}
+a[href^="tel"]::before {
+content: "☎ ";
+}
+a[download]::before {
+content: "⬇ ";
+}
+
+h2::before {
+content: "//";
+color: hsl(64, 70%, 71%);  
+}
+h2 + p::first-line {
+font-weight: 600;
+}
