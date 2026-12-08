@@ -240,3 +240,10 @@ clear: both;
 }
 .card {
 overflow: auto;   }
+
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
+}
