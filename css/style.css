@@ -73,16 +73,20 @@ letter-spacing: 1px;
 }
 
 .btn {
-background-color: #1f5fa8;
-color: white;
+background-color: #108e7d;
+color: rgb(209, 140, 140);
 font-family: inherit; /* buttons do not inherit fonts by default */
 font-size: 1rem;
 border: none;
 cursor: pointer;
 }
 .btn-secondary {
-background-color: #5a6b7d;
+background-color: #4b8e69;
 }
 .card {
-background-color: white;
+background-color: rgb(209, 158, 201);
+}
+
+#contact {
+background-color: #f9d9f6;
 }
