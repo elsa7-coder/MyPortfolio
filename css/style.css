@@ -227,3 +227,16 @@ border-left: 6px solid hsl(37, 91%, 55%);
 .card {
 padding: 1rem 1.5rem;
 margin: 1rem 0;}
+
+.screenshot {
+float: left;
+width: 45%;
+margin: 0 1.5rem 1rem 0;  }
+
+
+.card h3,
+.card details {
+clear: both;  
+}
+.card {
+overflow: auto;   }
