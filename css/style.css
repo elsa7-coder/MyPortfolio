@@ -306,3 +306,25 @@ background-color: white;
 border: 1px solid #d5dde8;
 text-align: center;
 }
+
+
+header {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 2rem;
+}
+#logo,
+header img {
+margin: 0; /* flexbox handles the centring now */
+}
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+text-align: left;
+}
+.hero-text h1 {
+margin: 0 0 0.5rem;
+}

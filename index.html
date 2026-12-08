@@ -15,30 +15,31 @@
 
 
 
-<header>
-    <canvas id="logo" >Elsabeth Berhanu logo</canvas>
+<header id ="top" >
+    <canvas id="logo" width="120" height="120">Elsabeth Berhanu logo</canvas>
     <h1>Elsabeth Berhanu</h1>
     <img id="myImage"
        src="images/profile.jpg" 
        alt=" My Image"
         title="Elsabeth Berhanu" >
 
-
+<div class="hero-text">
+<h1>Elsabeth Berhanu</h1>
     <p class="tagline">Software Engineering student and aspiring web developer.</p>
-
- 
-      <article class="card">
-    <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-
-   <button type= "submit" class="btn">Send Message</button>
-<button type= "reset" class="btn btn-secondary">Clear</button>
-</article>
+     <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 <dialog id="hireDialog">
       <h2>Available for internships</h2>
       <p>I am available for freelance web projects and internships from October 2027.</p>
       <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
       <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
+    </div>
+    
+      <article class="card">
+   <button type= "submit" class="btn">Send Message</button>
+<button type= "reset" class="btn btn-secondary">Clear</button>
+</article>
+
 
     <nav>
       <a href="#about">About</a> |
