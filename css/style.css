@@ -372,3 +372,13 @@ grid-template-columns: 1fr 1fr;
 column-gap: 2rem;
 row-gap: 1rem;
 }
+
+
+:root {  
+--primary: #1f5fa8;
+}
+h2 {
+color: var(--primary);
+}
+.badge {
+color: var(--badge-text, white);  }
