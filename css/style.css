@@ -357,5 +357,12 @@ background-color: white;
 border: 1px solid #d5dde8;
 }
 
-
+.project-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 1.5rem;
+}
+.project-grid .card {
+margin: 0; 
+}
 
