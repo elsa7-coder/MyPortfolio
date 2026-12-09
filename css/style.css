@@ -399,3 +399,20 @@ color: var(--badge-text, white);  }
 }
 background-color: var(--surface);
 color: var(--text);
+
+
+
+img {
+max-width: 100%;  
+height: auto;
+}
+fieldset {
+
+min-width: 0;  
+}
+select,
+textarea {
+max-width: 100%;
+}
+.table-wrap {
+overflow-x: auto;  }
