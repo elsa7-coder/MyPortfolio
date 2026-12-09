@@ -382,3 +382,18 @@ color: var(--primary);
 }
 .badge {
 color: var(--badge-text, white);  }
+
+
+:root {
+--primary: #1f5fa8;
+--primary-dark: #0b2d55;
+--accent: hsl(37, 91%, 55%);
+--text: #22313f;
+--muted: #5a6b7d;
+--bg: #f4f6f9;
+--surface: white;
+--border: #d5dde8;
+--overlay: rgba(255, 255, 255, 0.88);
+--glow: #fff3dc; 
+--space: 1rem;
+}
