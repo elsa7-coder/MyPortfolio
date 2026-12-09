@@ -79,7 +79,7 @@ text-decoration: none;}
 
 a:link { color: #df092db1; }  
 a:visited { color: #6a3fa0; }  
-a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:hover { color: hsl(238, 98%, 50%); text-decoration: underline; }
 a:active { color: #b03a2e; }
 
 
@@ -477,7 +477,7 @@ color: var(--text);
 
 .btn,
 nav a {
-transition: background-color 0.3s ease;
+transition: background-color 0.9s ease;
 
 }
 .card img {
@@ -514,7 +514,7 @@ to { transform: rotate(360deg); }
 }
 
 #logo {
-animation: spin 1s ease-out infinite;
+animation: spin 1s ease-out ;
 }
  @keyframes pulse {
 0% { transform: scale(1); }
@@ -522,5 +522,12 @@ animation: spin 1s ease-out infinite;
 100% { transform: scale(1); }
 }
 .badge {
-animation: pulse 1.5s ease-in-out infinite;
+animation: pulse 1.5s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+* {
+animation: none !important;
+transition: none !important;
+}
 }
