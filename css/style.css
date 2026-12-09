@@ -397,3 +397,5 @@ color: var(--badge-text, white);  }
 --glow: #fff3dc; 
 --space: 1rem;
 }
+background-color: var(--surface);
+color: var(--text);
